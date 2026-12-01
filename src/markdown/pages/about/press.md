@@ -1,10 +1,16 @@
 ---
 path: press
-date: 2026-08-04T15:18:46.255Z
+date: 2026-12-01T14:13:14.135Z
 title: CTL in the News
 sort: 9
 nav: about
 ---
+11/24/2026 - [CTL Partners with Local Organizations for Fall Field Experiences](https://www.boothbayregister.com/article/ctl-partners-local-organizations-fall-field-experiences/276618)
+
+10/29/2026 - [Students Dig In to Feed Neighbors at Twin Villages Foodbank Farm](https://lcnme.com/367495/announcements/students-dig-in-to-feed-neighbors-at-twin-villages-foodbank-farm/)[](https://lcnme.com/367495/announcements/students-dig-in-to-feed-neighbors-at-twin-villages-foodbank-farm/)[](https://www.boothbayregister.com/article/ctl-partners-local-organizations-fall-field-experiences/276618)
+
+10/15/2026 - [CTL Awarded Community Service Grant](https://lcnme.com/366635/announcements/center-for-teaching-and-learning-awarded-community-service-grant/)
+
 8/4/2026 - [CTL Students Win Poetry Awards in Annual Nationwide Contest](https://www.boothbayregister.com/article/ctl-students-win-poetry-awards-annual-nationwide-contest/272988)
 
 6/10/2026 - [CTL Students Are Honored at Eighth-Grade Graduation Ceremony](https://www.boothbayregister.com/article/ctl-students-are-honored-eighth-grade-graduation-ceremony/271143)
