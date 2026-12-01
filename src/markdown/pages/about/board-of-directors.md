@@ -1,6 +1,6 @@
 ---
 path: board-of-directors
-date: 2026-12-01T14:17:07.426Z
+date: 2026-12-01T14:17:44.764Z
 title: Board of Directors
 sort: 6
 nav: about
@@ -47,4 +47,4 @@ Born in Southern West Virginia, Brita Wanger grew up in the Western Mountains of
 
 
 **Thomas Newkirk**\
-Tom attended Oberlin College, taught in the Boston Public schools, and received his Ph.D. in Education from the University of Texas in 1977. He joined the University of New Hampshire English Department in that year and taught there for his entire 39-year career. He created and directed the New Hampshire Literacy program at UNH, a summer institute that drew teachers from across the country and Canada. He has written numerous books and articles on literacy, most recently, Literacy's Democratic Roots: A Personal Tour Through Eight Big Ideas (Heinemann). He also  edited many collections, the first, Understanding Writing: Ways of Observing, Learning and Teaching  with CTL founder Nancie Atwell.  He has felt honored to follow and support her work--and the exceptional school she created.
+Tom attended Oberlin College, taught in the Boston Public schools, and received his Ph.D. in Education from the University of Texas in 1977. He joined the University of New Hampshire English Department in that year and taught there for his entire 39-year career. He created and directed the New Hampshire Literacy program at UNH, a summer institute that drew teachers from across the country and Canada. He has written numerous books and articles on literacy, most recently, *Literacy's Democratic Roots: A Personal Tour Through Eight Big Ideas* (Heinemann). He also  edited many collections, the first, *Understanding Writing: Ways of Observing, Learning and Teaching,*  with CTL founder Nancie Atwell.  He has felt honored to follow and support her work—and the exceptional school she created.
