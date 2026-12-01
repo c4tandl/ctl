@@ -1,6 +1,6 @@
 ---
 path: board-of-directors
-date: 2026-11-15T22:07:15.477Z
+date: 2026-12-01T14:17:07.426Z
 title: Board of Directors
 sort: 6
 nav: about
@@ -41,3 +41,10 @@ Katy’s children, Madoka, class of 2023, and Ryo, class of 2026, have attended 
 
 **Brita Wanger**\
 Born in Southern West Virginia, Brita Wanger grew up in the Western Mountains of Maine. She enjoyed a 15 year stint at NBC Universal, serving as creative executive for Late Night and Specials Programming for the network and co-creating the storied NBC Late Night Writers Workshop. Since returning to Maine in 2018, Brita and her husband Doug have lived in Alna with their children, Billy and Alice (CTL class of 2028). In Maine, Brita has served as Director of Media and Performing Arts for the Maine Arts Commission, served as state coordinator for the NEA’s Poetry Out Loud program and led projects for Maine’s “Percent for Art” legislation, which ensures public art is a part of all State-funded building projects.  Brita still leads workshops in comedy writing every chance she gets. Brita has been part of the CTL parent community since 2020 and is pleased to have the opportunity to serve on the board.
+
+![](https://res.cloudinary.com/center-for-teaching-learning/image/upload/v1796134607/photo_fhlmqq.jpg)
+
+
+
+**Thomas Newkirk**\
+Tom attended Oberlin College, taught in the Boston Public schools, and received his Ph.D. in Education from the University of Texas in 1977. He joined the University of New Hampshire English Department in that year and taught there for his entire 39-year career. He created and directed the New Hampshire Literacy program at UNH, a summer institute that drew teachers from across the country and Canada. He has written numerous books and articles on literacy, most recently, Literacy's Democratic Roots: A Personal Tour Through Eight Big Ideas (Heinemann). He also  edited many collections, the first, Understanding Writing: Ways of Observing, Learning and Teaching  with CTL founder Nancie Atwell.  He has felt honored to follow and support her work--and the exceptional school she created.
