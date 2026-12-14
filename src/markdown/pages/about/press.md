@@ -1,10 +1,14 @@
 ---
 path: press
-date: 2026-12-01T14:13:14.135Z
+date: 2026-12-14T19:30:48.667Z
 title: CTL in the News
 sort: 9
 nav: about
 ---
+12/8/2026 - [CTL Teachers Present at National Conference](https://www.boothbayregister.com/article/ctl-teachers-present-national-conference/276974)
+
+11/30/2026 - [](https://www.boothbayregister.com/article/ctl-teachers-present-national-conference/276974)[CTL Poet Places First in Inkblot Writing Contest](https://www.boothbayregister.com/article/ctl-poet-places-first-inkblot-writing-contest/276765)
+
 11/24/2026 - [CTL Partners with Local Organizations for Fall Field Experiences](https://www.boothbayregister.com/article/ctl-partners-local-organizations-fall-field-experiences/276618)
 
 10/29/2026 - [Students Dig In to Feed Neighbors at Twin Villages Foodbank Farm](https://lcnme.com/367495/announcements/students-dig-in-to-feed-neighbors-at-twin-villages-foodbank-farm/)[](https://lcnme.com/367495/announcements/students-dig-in-to-feed-neighbors-at-twin-villages-foodbank-farm/)[](https://www.boothbayregister.com/article/ctl-partners-local-organizations-fall-field-experiences/276618)
