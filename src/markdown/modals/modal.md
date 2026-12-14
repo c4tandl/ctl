@@ -2,10 +2,10 @@
 title: Modal
 illustration: happy-acorn
 color: green
-enabled: true
+enabled: false
 pages:
   - home
-date: 2026-10-26T14:36:13.752Z
+date: 2026-12-14T19:36:26.554Z
 ---
 CTL's fall open house is on Sunday, November 8, from 3:30-5:00. All members of the midcoast community are invited to tour the school, meet the faculty, and ask questions about the program. We welcome families with children of all ages to attend and learn about the school.  
 
