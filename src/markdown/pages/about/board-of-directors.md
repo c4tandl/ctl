@@ -1,6 +1,6 @@
 ---
 path: board-of-directors
-date: 2026-12-01T14:17:44.764Z
+date: 2026-12-17T14:43:17.023Z
 title: Board of Directors
 sort: 6
 nav: about
@@ -44,7 +44,10 @@ Born in Southern West Virginia, Brita Wanger grew up in the Western Mountains of
 
 ![](https://res.cloudinary.com/center-for-teaching-learning/image/upload/v1796134607/photo_fhlmqq.jpg)
 
-
-
 **Thomas Newkirk**\
 Tom attended Oberlin College, taught in the Boston Public schools, and received his Ph.D. in Education from the University of Texas in 1977. He joined the University of New Hampshire English Department in that year and taught there for his entire 39-year career. He created and directed the New Hampshire Literacy program at UNH, a summer institute that drew teachers from across the country and Canada. He has written numerous books and articles on literacy, most recently, *Literacy's Democratic Roots: A Personal Tour Through Eight Big Ideas* (Heinemann). He also  edited many collections, the first, *Understanding Writing: Ways of Observing, Learning and Teaching,*  with CTL founder Nancie Atwell.  He has felt honored to follow and support her work—and the exceptional school she created.
+
+![](https://res.cloudinary.com/center-for-teaching-learning/image/upload/v1797518559/IMG_8916_fqa6wh.jpg)
+
+**Aimée Jack**\
+Aimée lives on Westport Island with her husband Mike, sons Ned and Finn (who both attend CTL), and daughter Audrey. She grew up in Lewiston, Maine, and holds a B.A. in English from Colby College and an M.A. in Shakespearean Studies from King’s College London. With a lifelong love of learning stemming from growing up in a family full of teachers, she feels a deep connection to CTL’s mission and is grateful for the opportunity to support the school. After previously holding roles at MIT and Harvard, she now serves as Assistant Vice President for Alumni and Donor Engagement, Operations, and Research at Colby College, and looks forward to bringing her experience in strategic planning, volunteer and community engagement, marketing, and operations to her work on the board.
